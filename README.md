@@ -17,8 +17,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/webmilmind1/deskcrew-claude-plugin/stargazers"><img src="https://img.shields.io/github/stars/webmilmind1/deskcrew-claude-plugin?style=flat&logo=github&label=Stars&color=ffd33d" alt="GitHub stars"></a>
-  <a href="https://github.com/webmilmind1/deskcrew-claude-plugin"><img src="https://img.shields.io/github/license/webmilmind1/deskcrew-claude-plugin?style=flat&label=License&color=e3a82b" alt="License"></a>
+  <a href="https://github.com/deskcrew-io/deskcrew-claude-plugin/stargazers"><img src="https://img.shields.io/github/stars/deskcrew-io/deskcrew-claude-plugin?style=flat&logo=github&label=Stars&color=ffd33d" alt="GitHub stars"></a>
+  <a href="https://github.com/deskcrew-io/deskcrew-claude-plugin"><img src="https://img.shields.io/github/license/deskcrew-io/deskcrew-claude-plugin?style=flat&label=License&color=e3a82b" alt="License"></a>
 </p>
 
 <p align="center">
@@ -31,7 +31,9 @@
   <a href="https://www.youtube.com/channel/UCW7g7TLiUbnK8zWF513ckFA"><img src="https://img.shields.io/badge/Watch_on_YouTube-FF0000?style=for-the-badge&logoColor=white&logo=youtube" alt="Watch on YouTube"></a>
 </p>
 
-<p align="center"><i>⭐ Help more people find DeskCrew. Star this repo!</i></p>
+<p align="center">
+  <a href="https://github.com/deskcrew-io/deskcrew-claude-plugin"><img src="https://deskcrew.io/packages/deskcrew-star.gif" alt="Find DeskCrew useful? Star this repository. One click helps other small teams find us." width="640"></a>
+</p>
 <!-- deskcrew-header:end -->
 
 Connects Claude Code to [DeskCrew](https://deskcrew.io): a helpdesk with live chat, email, Slack and Discord tickets in one inbox, and a knowledge base your answers are grounded in.
@@ -45,7 +47,7 @@ Connects Claude Code to [DeskCrew](https://deskcrew.io): a helpdesk with live ch
 ## Install
 
 ```bash
-claude plugin marketplace add webmilmind1/deskcrew-claude-plugin
+claude plugin marketplace add deskcrew-io/deskcrew-claude-plugin
 claude plugin install deskcrew
 ```
 

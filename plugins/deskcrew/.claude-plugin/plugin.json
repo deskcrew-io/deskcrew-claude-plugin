@@ -7,7 +7,7 @@
     "url": "https://deskcrew.io"
   },
   "homepage": "https://deskcrew.io/integrations",
-  "repository": "https://github.com/webmilmind1/deskcrew-claude-plugin",
+  "repository": "https://github.com/deskcrew-io/deskcrew-claude-plugin",
   "license": "MIT",
   "keywords": [
     "helpdesk",

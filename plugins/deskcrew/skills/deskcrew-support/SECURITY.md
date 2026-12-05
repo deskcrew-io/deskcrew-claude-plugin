@@ -56,7 +56,7 @@ DeskCrew under **Dashboard → Agents**; it stops working immediately.
 ### 4. Supply chain
 
 Verify what you installed matches what we published: the plugin's source is
-<https://github.com/webmilmind1/deskcrew-claude-plugin>, and Claude Code installs it from
+<https://github.com/deskcrew-io/deskcrew-claude-plugin>, and Claude Code installs it from
 that repository. The skill is a single `SKILL.md` plus this file: no scripts, no
 dependencies, no install hooks, nothing that executes. Read it. It is short on purpose.
 

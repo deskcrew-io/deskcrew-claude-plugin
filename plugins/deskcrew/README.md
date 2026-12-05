@@ -11,7 +11,7 @@ Connects Claude Code to [DeskCrew](https://deskcrew.io): a helpdesk with live ch
 ## Install
 
 ```bash
-claude plugin marketplace add webmilmind1/deskcrew-claude-plugin
+claude plugin marketplace add deskcrew-io/deskcrew-claude-plugin
 claude plugin install deskcrew
 ```
 
