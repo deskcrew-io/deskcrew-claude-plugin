@@ -4,7 +4,7 @@
       "type": "http",
       "url": "https://deskcrew.io/api/helpdesk/mcp",
       "headers": {
-        "Authorization": "Bearer ${DESKCREW_MCP_KEY:-}"
+        "Authorization": "Bearer ${user_config.api_key}"
       }
     }
   }

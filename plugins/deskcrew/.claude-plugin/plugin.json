@@ -1,7 +1,7 @@
 {
   "name": "deskcrew",
-  "description": "DeskCrew helpdesk for Claude Code. Connects to DeskCrew's helpdesk MCP server to read tickets, draft replies grounded in your knowledge base for a person to approve, and publish knowledge base and changelog entries. Run /deskcrew-setup after installing to add your credential.",
-  "version": "1.1.0",
+  "description": "DeskCrew helpdesk for Claude Code. Connects to DeskCrew's helpdesk MCP server to read tickets, draft replies grounded in your knowledge base for a person to approve, and publish knowledge base and changelog entries. Claude Code asks for your DeskCrew credential when you enable it; /deskcrew-setup shows where to create one.",
+  "version": "1.2.0",
   "author": {
     "name": "DeskCrew",
     "url": "https://deskcrew.io"
@@ -17,9 +17,17 @@
     "customer-support",
     "changelog"
   ],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://deskcrew.io/privacy",
   "documentationUrl": "https://deskcrew.io/integrations",
   "supportUrl": "https://deskcrew.io/help",
-  "termsOfServiceUrl": "https://deskcrew.io/terms"
+  "termsOfServiceUrl": "https://deskcrew.io/terms",
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "DeskCrew credential",
+      "description": "An agent credential from your DeskCrew dashboard (Agents, then Mint credential). It starts with mcp_ and is sent only to the DeskCrew helpdesk server.",
+      "sensitive": true
+    }
+  }
 }

@@ -2,7 +2,7 @@
 name: deskcrew-support
 description: Run a customer support desk on DeskCrew. Read new tickets, answer from the knowledge base, and file replies as drafts for a person to approve. Use when handling customer support tickets in a DeskCrew workspace.
 license: MIT
-compatibility: Requires outbound HTTPS to deskcrew.io and a DeskCrew credential in DESKCREW_MCP_KEY (set up with /deskcrew-setup).
+compatibility: Requires outbound HTTPS to deskcrew.io and a DeskCrew credential entered in the plugin's settings (see /deskcrew-setup).
 ---
 
 # DeskCrew support agent
@@ -19,8 +19,8 @@ not autonomy.
 This plugin already connects Claude Code to DeskCrew's helpdesk MCP server
 (`https://deskcrew.io/api/helpdesk/mcp`). The only step is the credential: run
 `/deskcrew-setup`, which walks through creating one under **Dashboard → Agents** in
-DeskCrew and putting it in the `DESKCREW_MCP_KEY` environment variable. It begins with
-`mcp_`. Keep it in the environment, never in a file you commit.
+DeskCrew. Claude Code asks for it when the plugin is enabled and keeps it in the plugin's
+settings. It begins with `mcp_`. Never put it in a file you commit.
 
 **A new credential is capped at the `draft` tier and cannot reach a customer.** That
 is the default, and it is the right one. The tools you need are already available:
@@ -128,6 +128,6 @@ recognising them is the job of a good agent.
 
 ## Requirements
 
-- `DESKCREW_MCP_KEY`: a DeskCrew agent credential (`mcp_…`), read from the
-  environment. Sign up free at <https://deskcrew.io>; `/deskcrew-setup` walks through it.
+- A DeskCrew agent credential (`mcp_…`), entered in the plugin's settings when it is
+  enabled. Sign up free at <https://deskcrew.io>; `/deskcrew-setup` walks through it.
 - Outbound HTTPS to `deskcrew.io`.

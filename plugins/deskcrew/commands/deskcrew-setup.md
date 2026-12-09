@@ -2,7 +2,7 @@
 description: Connect Claude Code to your DeskCrew workspace (one-time credential)
 ---
 
-The user wants to connect Claude Code to their DeskCrew helpdesk. Guide them through the steps below. Do not paste or store their credential yourself; it belongs in their environment.
+The user wants to connect Claude Code to their DeskCrew helpdesk. Guide them through the steps below. Do not ask them to paste the credential into the conversation, and do not store it yourself: Claude Code keeps it in the plugin's settings.
 
 ## Step 1 · Mint a credential (one time)
 
@@ -10,15 +10,11 @@ The user wants to connect Claude Code to their DeskCrew helpdesk. Guide them thr
 2. Go to **Agents → Mint credential**. Choose the tools to allow. New credentials start at the **draft** tier: the agent can read tickets and file replies for a human to approve, but cannot send. An admin escalates specific tools later if wanted.
 3. Copy the credential. It starts with `mcp_` and is shown once.
 
-## Step 2 · Put it in the environment
+## Step 2 · Give it to the plugin
 
-The plugin's MCP server reads `DESKCREW_MCP_KEY`. Add to the shell profile (or the project's `.env` if Claude Code loads it):
+Claude Code asks for the **DeskCrew credential** when the plugin is enabled. Paste it there. To change it later, open `/plugin`, choose the DeskCrew plugin and edit its settings.
 
-```bash
-export DESKCREW_MCP_KEY=mcp_…
-```
-
-Restart Claude Code so the plugin picks it up.
+Restart Claude Code if `deskcrew` does not connect straight away.
 
 ## Step 3 · Verify
 

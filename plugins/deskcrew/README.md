@@ -50,7 +50,7 @@ Every tool carries a title and MCP hints. **Read-only** tools never change anyth
 
 ## Credential and data
 
-The MCP server reads `DESKCREW_MCP_KEY` from your environment and sends it only to `https://deskcrew.io/api/helpdesk/mcp` over HTTPS. Credentials are created and revoked per agent in the DeskCrew dashboard, are bound to one workspace, and are limited per tool.
+The plugin asks for your DeskCrew credential when you enable it, stores it as a sensitive setting in Claude Code, and sends it only to `https://deskcrew.io/api/helpdesk/mcp` over HTTPS. It never reads anything from your environment or files. Credentials are created and revoked per agent in the DeskCrew dashboard, are bound to one workspace, and are limited per tool.
 
 Privacy policy: https://deskcrew.io/privacy
 

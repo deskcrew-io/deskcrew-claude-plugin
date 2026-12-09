@@ -47,8 +47,9 @@ of three replies per five minutes, so a looping agent cannot flood one conversat
 
 ### 3. Credential compromise
 
-The plugin contains **no secrets**. You supply your own credential in the `DESKCREW_MCP_KEY`
-environment variable (`/deskcrew-setup` walks through it), never in a file you commit.
+The plugin contains **no secrets**. You supply your own credential in the plugin's settings,
+which Claude Code asks for when the plugin is enabled and stores as a sensitive value
+(`/deskcrew-setup` walks through it). Never put it in a file you commit.
 
 A leaked `mcp_…` credential is scoped to one workspace and one tier. Revoke it in
 DeskCrew under **Dashboard → Agents**; it stops working immediately.
